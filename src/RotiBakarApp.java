@@ -19,6 +19,7 @@ public class RotiBakarApp {
         System.out.println("1. Vanila  - Rp 10.000");
         System.out.println("2. Coklat  - Rp 12.000");
         System.out.println("3. Kacang  - Rp 11.000");
+        System.out.println("4. Keju    - Rp 15.000");
         System.out.println("------------------------------------------");
 
         System.out.print("Pilih rasa (1/2/3): ");
@@ -57,6 +58,10 @@ class RotiBakar {
             case 3 -> {
                 rasa = "Kacang";
                 harga = 11000;
+            }
+            case 4 -> {
+                rasa = "Keju";
+                harga = 15000;
             }
             default -> {
                 System.out.println("Pilihan tidak valid! Roti default: Vanila");
